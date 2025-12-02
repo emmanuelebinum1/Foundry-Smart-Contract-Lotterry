@@ -1,0 +1,9 @@
+{
+    "solidity.packageDefaultDependenciesContractsDirectory": "",
+    "solidity.packageDefaultDependenciesDirectory": "lib",
+    "solidity.remappings": [
+        "forge-std/=lib/forge-std/src/",
+        "src/=src/",
+        "script/=script/"
+    ]
+}
